@@ -1,0 +1,97 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #1e3a5f;
+}
+
+.card {
+    max-width: 380px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px #00000015;
+    animation: fadeIn 1s ease;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover,
+.card:focus-within {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px #00000025;
+}
+
+.tag {
+    background: #e1eaf5;
+    color: #1e3a5f;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+h2 {
+    color: #1e3a5f;
+}
+
+p {
+    line-height: 1.6;
+}
+
+a {
+    display: inline-block;
+    background: #1e3a5f;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+a:hover,
+a:focus-visible {
+    background: #345b85;
+}
+
+a:focus-visible {
+    outline: 3px solid #1e3a5f;
+    outline-offset: 4px;
+}
+
+/* Entry animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .card, a {
+        animation: none;
+        transition: none;
+    }
+
+    .card:hover,
+    .card:focus-within {
+        transform: none;
+    }
+}
