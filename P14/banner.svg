@@ -1,0 +1,10 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240">
+    <rect width="800" height="240" fill="#1e3a5f"/>
+    <text x="400" y="100" fill="white" font-size="36" font-family="Arial" text-anchor="middle">
+        Web Development
+    </text>
+    <text x="400" y="155" fill="white" font-size="22" font-family="Arial" text-anchor="middle">
+        HTML | CSS | JavaScript
+    </text>
+</svg>
