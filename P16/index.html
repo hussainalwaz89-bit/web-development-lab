@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Manipulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>JavaScript String Functions</h1>
+
+    <main>
+        <section class="card">
+            <h2>Format Name</h2>
+            <input id="name" placeholder="Enter your name">
+            <button onclick="showName()">Format</button>
+            <p id="nameResult"></p>
+        </section>
+
+        <section class="card">
+            <h2>Create Slug</h2>
+            <input id="slug" placeholder="Enter a title">
+            <button onclick="showSlug()">Create Slug</button>
+            <p id="slugResult"></p>
+        </section>
+
+        <section class="card">
+            <h2>Truncate Text</h2>
+            <input id="text" placeholder="Enter a long text">
+            <button onclick="showTruncate()">Truncate</button>
+            <p id="textResult"></p>
+        </section>
+
+        <section class="card">
+            <h2>Mask Email</h2>
+            <input id="email" type="email" placeholder="Enter email">
+            <button onclick="showEmail()">Mask Email</button>
+            <p id="emailResult"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
